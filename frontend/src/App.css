@@ -1,0 +1,101 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f0f0f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+.upload-container {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 25px;
+  background-color: #181818;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading */
+.upload-title {
+  width: 100%;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.upload-container form {
+  width: 100%;
+}
+
+/* Labels (optional) */
+.upload-container label {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Inputs & textarea */
+.upload-container input[type="text"],
+.upload-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.upload-container textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* File inputs */
+.upload-container input[type="file"] {
+  width: 100%;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+/* Upload button */
+.upload-container button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff0000;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.upload-container button:hover {
+  background-color: #cc0000;
+}
+
+/* Error / success messages */
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.message.error {
+  color: #ff4d4d;
+}
+
+.message.success {
+  color: #4caf50;
+}
